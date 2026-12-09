@@ -22,12 +22,12 @@ SOFTWARE.
 
 ---
 
-This MIT License applies to the source code in `src/`.
+This MIT License applies to the Earth Engine source code in `gee/`.
 
-Documents in `docs/` and `docs/examples/` are released under
+The README and other documentation in this repository are released under
 Creative Commons Attribution 4.0 International (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/
 
-The JANUS framework paper (`docs/janus-framework.pdf`) is © 2025
-Alejandro Feged-Rivadeneira and is also released under CC BY 4.0 per its
-original publication (https://doi.org/10.21203/rs.3.rs-7580516/v1).
+The JANUS framework paper is (c) 2025 Alejandro Feged-Rivadeneira and is
+released under CC BY 4.0 per its original publication
+(https://doi.org/10.21203/rs.3.rs-7580516/v1). It is not included here.
